@@ -1,0 +1,101 @@
+main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: calc(100vh - 6rem);
+    color: white;
+    padding: 2rem 0;
+}
+
+.details {
+    height: 100%;
+    min-width: 50%;
+}
+
+.poster {
+    display: flex;
+    height: 100%;
+    min-width: 50%;
+}
+
+.poster img {
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+}
+
+.details h1 {
+    font-size: 3rem;
+}
+
+.details p {
+    font-size: 1rem;
+    color: rgba(255, 255, 255, 0.76);
+}
+
+.link-bttns button {
+    padding: 1rem 2rem;
+    border-radius: 10px;
+    font-size: 1.25rem;
+    margin: 2rem 1rem 2rem 0;
+    cursor: pointer;
+}
+
+.link-bttns button:nth-of-type(2) {
+    color: white;
+    border: 1px solid white;
+}
+
+.link-bttns button:nth-of-type(1) {
+    background-color: rgb(255, 196, 0);
+}
+
+.meta-logo {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 0;
+}
+
+.meta-logo span:nth-of-type(1) {
+    background-color: rgb(255, 196, 0);
+    color: black;
+    padding: 0.15rem 0.5rem;
+    border-radius: 5px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.meta-logo span:nth-of-type(2) {
+    color: rgb(255, 196, 0);
+    font-size: 0.75rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.navigate-bttns {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 1rem;
+}
+
+.navigate-bttns div i {
+    font-size: 1.5rem;
+    border: 1px solid white;
+    padding: 0.5rem;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+@media screen and (max-width: 970px) {
+    main {
+        flex-direction: column;
+    }
+
+    .link-bttns button {
+        margin: 2rem 0;
+    }
+}

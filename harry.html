@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEW MOVIES</title>
+    <link rel="stylesheet" href="header.css">
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <header>
+        <nav class="frame">
+            <div class="logo">
+                <span>NEW</span>
+                <span>MOVIES</span>
+            </div>
+            <div class="nav-bttns">
+                <a href="">New Movie</a>
+                <a href="">Genre</a>
+                <a href="">Country</a>
+                <a href="">Movie</a>
+                <a href="">TV Series</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="frame">
+         <!-- load js content here -->
+        <div class="details" id="movie-content">
+            <h1 id="title"></h1>
+            <div class="movie-meta">
+                <div class="meta-logo">
+                    <span>NEW</span>
+                     <span>PG</span>
+                    <p>8.2</p>
+                    <p id="date"></p>
+                    <p id="duration"></p>
+                    <p id="type"></p>
+                </div>
+            </div>
+            <p id="description"></p>
+            <div class="link-bttns">
+                <button id="trailer">Watch trailer</button>
+                <button id="read-more">Read More</button>
+            </div>
+            <div class="navigate-bttns">
+                <div id="dec-bttn"><i class="fa-solid fa-angle-left"></i></div>
+                <div id="inc-bttn"><i class="fa-solid fa-angle-right"></i></div>
+            </div>
+        </div>
+        <div class="poster">
+            <img id="poster-img" src="" alt="">
+        </div>
+    </main>
+
+    <script src="harry.js"></script>
+</body>
+
+</html>
